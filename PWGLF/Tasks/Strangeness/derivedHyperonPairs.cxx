@@ -43,12 +43,12 @@ struct DerivedHyperonPairs {
   Configurable<float> maxZ{"maxZ", 10.f, "Maximum absolute PV z (cm)"};
 
   HistogramRegistry hist{"hist", {
-    {"lambdaMass", "V0 hypotheses;M_{p#pi} (GeV);p_{T} (GeV);baryon sign", {HistType::kTH3F, {{160, 1.075, 1.155}, {100, 0., 10.}, {2, -2., 2.}}}},
-    {"cascadeMass", "Cascades after Lambda cut;M_{#Lambda#pi} (GeV);p_{T} (GeV);baryon sign", {HistType::kTH3F, {{400, 1.25, 1.45}, {100, 0., 10.}, {2, -2., 2.}}}},
-    {"lambdaLambda", "Lambda Lambda;M (GeV);p_{T} (GeV);baryon sign", {HistType::kTH3F, {{400, 2.22, 2.42}, {100, 0., 10.}, {2, -2., 2.}}}},
-    {"lambdaPiXi", "Lambda pion Xi;M (GeV);p_{T} (GeV);baryon sign", {HistType::kTH3F, {{500, 2.55, 2.80}, {100, 0., 10.}, {2, -2., 2.}}}},
-    {"proxyMass", "Proxy leg;M (GeV);M_{#Lambda#pi} (GeV)", {HistType::kTH2F, {{500, 2.55, 2.80}, {200, 1.25, 1.45}}}},
-  }};
+                                   {"lambdaMass", "V0 hypotheses;M_{p#pi} (GeV);p_{T} (GeV);baryon sign", {HistType::kTH3F, {{160, 1.075, 1.155}, {100, 0., 10.}, {2, -2., 2.}}}},
+                                   {"cascadeMass", "Cascades after Lambda cut;M_{#Lambda#pi} (GeV);p_{T} (GeV);baryon sign", {HistType::kTH3F, {{400, 1.25, 1.45}, {100, 0., 10.}, {2, -2., 2.}}}},
+                                   {"lambdaLambda", "Lambda Lambda;M (GeV);p_{T} (GeV);baryon sign", {HistType::kTH3F, {{400, 2.22, 2.42}, {100, 0., 10.}, {2, -2., 2.}}}},
+                                   {"lambdaPiXi", "Lambda pion Xi;M (GeV);p_{T} (GeV);baryon sign", {HistType::kTH3F, {{500, 2.55, 2.80}, {100, 0., 10.}, {2, -2., 2.}}}},
+                                   {"proxyMass", "Proxy leg;M (GeV);M_{#Lambda#pi} (GeV)", {HistType::kTH2F, {{500, 2.55, 2.80}, {200, 1.25, 1.45}}}},
+                                 }};
 
   using V0s = soa::Join<aod::V0CollRefs, aod::V0Cores, aod::V0Extras>;
   using Cascades = soa::Join<aod::CascCollRefs, aod::CascCores, aod::CascExtras>;
